@@ -1,0 +1,49 @@
+.body {
+    background: linear-gradient(100deg,rgb(113, 154, 241),rgb(76, 45, 88));
+}
+section {display: grid;
+ position: fixed;
+  gap: 10px;
+  top: 10px;
+  left: 40%;
+
+
+}
+.h1 { display: grid;
+   
+    color: antiquewhite;
+   margin: 30px;
+   font-size:40px;
+  
+}
+button {
+    display: grid;
+    border-radius: 20px;
+    background-color: chocolate;
+    align-items: center;
+    color: white;
+    border: 0;
+    font-size: 20px;}
+    
+    table {
+        width: 100%;
+        border-collapse: collapse; 
+        font-family: Arial, sans-serif;
+        margin-top: 20px;
+    }
+    
+   
+      table td {
+        border: 1px solid #ddd; 
+        padding: 12px;          
+        text-align: left;       
+    } 
+    
+    
+    table th {
+        border: 1px solid #ddd; 
+        background-color: #4CAF50;
+        color: white;
+    }
+    
+    
